@@ -1,37 +1,50 @@
-# Certified Network Security Practitioner (CNSP) Notes
+# 🛡️ Certified Network Security Practitioner (CNSP)
 
-This repository contains comprehensive study notes and materials for the Certified Network Security Practitioner (CNSP) certification.
+> **Master the Art of Network Defense.**  
+> *Comprehensive study notes and practical guides for the modern security professional.*
 
-## Overview
+---
 
-The Certified Network Security Practitioner (CNSP) program covers essential skills and knowledge required for network security professionals. These notes are organized by module to assist with study and review.
+## 📖 Overview
 
-## Contents
+Welcome to the **Certified Network Security Practitioner (CNSP)** repository. This collection represents a deep dive into the critical domains of network security. Whether you are preparing for certification or sharpening your skills, these modules provide the tactical knowledge needed to secure complex infrastructures.
 
-The repository includes PDF notes for the following modules:
+## 🗂️ Module Index
 
-*   **Module 1:** TCP/IP Protocols and Networking Basics
-*   **Module 2:** Network Discovery Protocols
-*   **Module 3:** Network Architectures
-*   **Module 4:** Network Scanning & Fingerprinting
-*   **Module 5:** Testing Network Services
-*   **Module 6:** Cryptography
-*   **Module 7:** Active Directory Security
-*   **Module 8:** Linux and Windows Security Basics
-*   **Module 9:** Common Vulnerabilities Affecting Windows Services
-*   **Module 10:** Testing Web Servers and Frameworks
-*   **Module 11:** Basic Malware Analysis
-*   **Module 12:** Social Engineering Attacks
-*   **Module 13:** Network Security Tools and Frameworks
-*   **Module 14:** Open-Source Intelligence Gathering (OSINT)
-*   **Module 15:** Database Security Basics
-*   **Module 16:** TLS Security Basics
-*   **Module 17:** Password Storage Best Practices
+| Module | Title | Focus Area |
+| :--- | :--- | :--- |
+| **01** | **TCP/IP Protocols & Networking Basics** | *Foundations* |
+| **02** | **Network Discovery Protocols** | *Reconnaissance* |
+| **03** | **Network Architectures** | *Design* |
+| **04** | **Network Scanning & Fingerprinting** | *Enumeration* |
+| **05** | **Testing Network Services** | *Vulnerability Assessment* |
+| **06** | **Cryptography** | *Encryption & Integrity* |
+| **07** | **Active Directory Security** | *Identity Management* |
+| **08** | **Linux & Windows Security Basics** | *System Hardening* |
+| **09** | **Common Vulnerabilities (Windows)** | *Exploitation* |
+| **10** | **Testing Web Servers & Frameworks** | *Web Security* |
+| **11** | **Basic Malware Analysis** | *Threat Analysis* |
+| **12** | **Social Engineering Attacks** | *Human Element* |
+| **13** | **Network Security Tools & Frameworks** | *Tooling* |
+| **14** | **OSINT Gathering** | *Intelligence* |
+| **15** | **Database Security Basics** | *Data Protection* |
+| **16** | **TLS Security Basics** | *Secure Communication* |
+| **17** | **Password Storage Best Practices** | *Authentication* |
 
-## Usage
+## 🚀 Key Learning Outcomes
 
-These documents are intended for educational purposes and personal study. Please refer to the official CNSP curriculum for the most up-to-date and complete information.
+*   **Analyze** and map network infrastructures using advanced discovery protocols.
+*   **Identify** vulnerabilities in Windows and Linux environments.
+*   **Execute** ethical hacking techniques to test network resilience.
+*   **Implement** robust cryptographic standards and secure password storage.
+*   **Defend** against social engineering and malware threats.
 
-## Disclaimer
+## ⚠️ Disclaimer
 
-This repository is a personal collection of notes and is not officially affiliated with the certification body.
+> These notes are for **educational purposes only**. The techniques and information contained herein are intended to help professionals secure networks. Always obtain proper authorization before testing any system.
+
+---
+
+<p align="center">
+  <sub>Maintained by <a href="https://github.com/Wael-Rd">Wael-Rd</a></sub>
+</p>
